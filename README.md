@@ -25,7 +25,15 @@ Edit it and the page updates; no code changes needed.
 - `/` jumps to search, `Esc` clears it
 - In the face list: `↑` `↓` `Home` `End` move, `Enter` selects
 
-## Put it online (free)
+## Put it on any web host (cPanel, FTP)
+
+The build uses relative paths, so it works at a domain root, in a subfolder or on a subdomain.
+
+1. `npm run build`
+2. Upload everything inside `dist/` to the site's folder (for example the subdomain's folder in cPanel File Manager).
+   `index.html` must sit directly in that folder.
+
+## Put it online on Vercel (free)
 
 1. Create a repository on GitHub and push this folder to it.
 2. Sign in to [vercel.com](https://vercel.com) with GitHub, choose **Add New → Project**, and import the repository.
