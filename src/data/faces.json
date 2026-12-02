@@ -1,0 +1,65 @@
+{
+  "group": "Cube",
+  "faces": [
+    {
+      "id": "front",
+      "name": "Front Face",
+      "color": "#4ade80",
+      "normal": [0, 0, 1],
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "location": "Ut enim ad minim veniam, quis nostrud exercitation.",
+      "tags": ["Lorem", "Ipsum"],
+      "connections": ["top", "bottom", "left", "right"]
+    },
+    {
+      "id": "back",
+      "name": "Back Face",
+      "color": "#60a5fa",
+      "normal": [0, 0, -1],
+      "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "location": "Excepteur sint occaecat cupidatat non proident.",
+      "tags": ["Dolor", "Sit"],
+      "connections": ["top", "bottom", "left", "right"]
+    },
+    {
+      "id": "right",
+      "name": "Right Face",
+      "color": "#f87171",
+      "normal": [1, 0, 0],
+      "description": "Sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus.",
+      "location": "Nulla facilisi, sed vitae arcu tempor.",
+      "tags": ["Amet", "Consectetur"],
+      "connections": ["front", "back", "top", "bottom"]
+    },
+    {
+      "id": "left",
+      "name": "Left Face",
+      "color": "#facc15",
+      "normal": [-1, 0, 0],
+      "description": "Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Vivamus sagittis lacus vel augue.",
+      "location": "Maecenas faucibus mollis interdum.",
+      "tags": ["Adipiscing", "Elit"],
+      "connections": ["front", "back", "top", "bottom"]
+    },
+    {
+      "id": "top",
+      "name": "Top Face",
+      "color": "#c084fc",
+      "normal": [0, 1, 0],
+      "description": "Aenean lacinia bibendum nulla sed consectetur. Cras mattis consectetur purus sit amet fermentum.",
+      "location": "Etiam porta sem malesuada magna mollis euismod.",
+      "tags": ["Tempor", "Magna"],
+      "connections": ["front", "back", "left", "right"]
+    },
+    {
+      "id": "bottom",
+      "name": "Bottom Face",
+      "color": "#fb923c",
+      "normal": [0, -1, 0],
+      "description": "Donec ullamcorper nulla non metus auctor fringilla. Integer posuere erat a ante venenatis dapibus.",
+      "location": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros.",
+      "tags": ["Aliqua", "Veniam"],
+      "connections": ["front", "back", "left", "right"]
+    }
+  ]
+}
