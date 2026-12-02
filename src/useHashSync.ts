@@ -12,8 +12,14 @@ export function useHashSync() {
   // Store → URL. Only write when it differs, so the two never loop.
   useEffect(() => {
     if (idFromHash() === selectedId) return
-    const { pathname, search } = window.location
-    history.pushState(null, '', selectedId ? `#${selectedId}` : pathname + search)
+    if (selectedId) {
+      // A plain hash assignment (not pushState) also works inside a Claude artifact,
+      // whose viewer only passes along simple #name links. It adds a history entry too.
+      window.location.hash = selectedId
+    } else {
+      const { pathname, search } = window.location
+      history.pushState(null, '', pathname + search)
+    }
   }, [selectedId])
 
   // URL → store

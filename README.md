@@ -33,6 +33,11 @@ The build uses relative paths, so it works at a domain root, in a subfolder or o
 2. Upload everything inside `dist/` to the site's folder (for example the subdomain's folder in cPanel File Manager).
    `index.html` must sit directly in that folder.
 
+## Publish as a Claude artifact
+
+`npm run build:artifact` writes `artifact/index.html`: one self-contained page (all code inlined),
+which is what a Claude artifact needs. Claude publishes that file.
+
 ## Put it online on Vercel (free)
 
 1. Create a repository on GitHub and push this folder to it.

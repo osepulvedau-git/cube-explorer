@@ -20,6 +20,8 @@
 
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }
+/* Explicit page background (an artifact viewer paints its own ground behind the page) */
+body { background: var(--bg); color: var(--text); }
 
 /* Top bar */
 .topbar {
